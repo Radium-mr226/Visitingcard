@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Visiting card</string>
+    <string name="full_name">Дубинин Родион Саныч</string>
+    <string name="title_description">Программист высшего класса</string>
+    <string name="number">+7-987-158-69</string>
+    <string name="tgeshka">tg:@Radium_Mr266</string>
+    <string name="email">wryotywork@gmail.com</string>
+</resources>
